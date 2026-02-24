@@ -16,6 +16,7 @@ public class TopicController {
         Timestamp timestamp=new Timestamp(System.currentTimeMillis());
         TopicModel topic=new TopicModel(idCounter++, name,timestamp,timestamp);
         topics.add(topic);
-        return "Topic add Sucessfully";
+        return "Topic add Successfully";
+
     }
 }
